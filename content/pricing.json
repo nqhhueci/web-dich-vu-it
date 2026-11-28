@@ -1,0 +1,8 @@
+{
+  "services": [
+    {"name": "Tối ưu máy tính cá nhân", "price": "350.000đ / máy", "note": "Tận nơi trong nội thành"},
+    {"name": "Tối ưu máy tính doanh nghiệp nhỏ", "price": "Liên hệ", "note": "Khảo sát miễn phí 5 đến 10 máy"},
+    {"name": "Cài đặt bật tắt máy từ xa", "price": "500.000đ / hệ thống", "note": "Bao gồm cấu hình router"},
+    {"name": "Lắp đặt KVM Extender", "price": "Từ 1.500.000đ", "note": "Tùy khoảng cách và thiết bị"}
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-dich-vu-it.pages.dev/sitemap.xml

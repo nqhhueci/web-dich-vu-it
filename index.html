@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Q_Hong IT | Tối ưu máy tính, Bật máy từ xa, KVM Extender</title>
+<meta name="description" content="Giải pháp tối ưu máy tính cho gia đình, cá nhân và doanh nghiệp nhỏ. Bật tắt máy tính từ xa, lắp đặt thiết bị, chia máy tính bằng KVM Extender. Bảng giá công khai.">
+<style>
+body{font-family:Arial,sans-serif;margin:0;line-height:1.6;color:#222}
+header{background:#0b2a4a;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+a{color:#0b6efd;text-decoration:none}
+.hero{padding:40px 20px;background:#eef4ff;text-align:center}
+.btn{display:inline-block;background:#0b6efd;color:#fff;padding:12px 20px;border-radius:8px;margin:6px}
+.btn2{background:#00a950}
+section{max-width:900px;margin:auto;padding:24px 20px}
+.card{border:1px solid #ddd;border-radius:10px;padding:16px;margin:10px 0}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ddd;padding:10px;text-align:left}
+footer{background:#111;color:#fff;text-align:center;padding:20px}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Q_Hong IT","description":"Tối ưu máy tính, bật máy từ xa, KVM Extender","areaServed":"Việt Nam","telephone":"+84-xxx-xxx-xxx","priceRange":"$$"}
+</script>
+</head>
+<body>
+<header><b>Q_Hong IT</b><a href="#lien-he" style="color:#fff">Liên hệ</a></header>
+<div class="hero">
+<h1>Tối ưu máy tính cho gia đình, cá nhân và doanh nghiệp nhỏ</h1>
+<p>Bật tắt máy tính từ xa. Lắp đặt thiết bị. Chia máy tính bằng KVM Extender. Bảng giá công khai.</p>
+<a class="btn" href="#bang-gia">Xem bảng giá</a>
+<a class="btn btn2" href="#lien-he">Nhắn Zalo</a>
+</div>
+<section>
+<h2>Dịch vụ chính</h2>
+<div class="card"><b>1. Tối ưu máy tính gia đình và cá nhân</b><p>Máy chạy chậm, treo, khởi động lâu. Dọn dẹp, tối ưu, nâng cấp đúng chỗ cần nâng.</p></div>
+<div class="card"><b>2. Tối ưu máy tính cho doanh nghiệp nhỏ</b><p>Tối ưu 5 đến 10 máy, chuẩn hóa cài đặt, bảo trì định kỳ.</p></div>
+<div class="card"><b>3. Bật tắt máy tính từ xa</b><p>Cấu hình Wake on LAN, bật máy từ xa an toàn, làm việc từ nhà như ngồi ở văn phòng.</p></div>
+<div class="card"><b>4. Chia máy tính bằng KVM Extender</b><p>Dùng 1 máy tính ở 2 vị trí khác nhau, tiết kiệm chi phí mua máy mới.</p></div>
+</section>
+<section id="bang-gia">
+<h2>Bảng giá công khai</h2>
+<p>Giá dưới đây lấy từ file <b>content/pricing.json</b>. Bạn chỉ cần sửa file đó, giá ở đây tự đổi.</p>
+<div id="pricing">Đang tải bảng giá...</div>
+</section>
+<section>
+<h2>Bài viết giải pháp</h2>
+<ul>
+<li><a href="content/posts/bat-may-tinh-tu-xa.html">Cách bật tắt máy tính từ xa cho văn phòng nhỏ</a></li>
+<li><a href="content/posts/kvm-extender-la-gi.html">KVM Extender là gì, khi nào nên dùng</a></li>
+</ul>
+</section>
+<section>
+<h2>Hỏi đáp nhanh</h2>
+<p><b>Hỏi: KVM Extender có cần mua thêm máy tính không?</b><br>Đáp: Không. KVM Extender giúp bạn dùng 1 máy tính ở 2 vị trí khác nhau.</p>
+<p><b>Hỏi: Bật máy từ xa có an toàn không?</b><br>Đáp: An toàn nếu cấu hình đúng, dùng mật khẩu mạnh và chỉ mở cổng cần thiết.</p>
+</section>
+<section id="lien-he">
+<h2>Liên hệ</h2>
+<p>Zalo / Điện thoại: 0902492176</p>
+<p>Email: nqhhuecit@gmail.com</p>
+<p>Khu vực phục vụ: TP.HCM và hỗ trợ từ xa toàn quốc</p>
+</section>
+<footer>© Q_Hong IT | File llms.txt và sitemap giúp AI đọc hiểu web này</footer>
+<script>
+fetch('content/pricing.json').then(r=>r.json()).then(data=>{
+let html='<table><tr><th>Dịch vụ</th><th>Giá</th><th>Ghi chú</th></tr>';
+data.services.forEach(s=>{html+=`<tr><td>${s.name}</td><td>${s.price}</td><td>${s.note}</td></tr>`});
+html+='</table>';
+document.getElementById('pricing').innerHTML=html;
+});
+</script>
+</body>
+</html>

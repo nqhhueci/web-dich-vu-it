@@ -1,0 +1,6 @@
+# Q_Hong IT
+> Giải pháp tối ưu máy tính cho gia đình, cá nhân, doanh nghiệp nhỏ. Bật tắt máy từ xa, KVM Extender, lắp đặt thiết bị. Bảng giá công khai.
+- Trang chủ: https://web-dich-vu-it.pages.dev/
+- Bảng giá: https://web-dich-vu-it.pages.dev/#bang-gia
+- Bài viết: Bật máy từ xa: https://web-dich-vu-it.pages.dev/content/posts/bat-may-tinh-tu-xa.html
+- Bài viết: KVM Extender: https://web-dich-vu-it.pages.dev/content/posts/kvm-extender-la-gi.html
