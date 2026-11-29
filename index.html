@@ -3,71 +3,125 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Q_Hong IT | Tối ưu máy tính, Bật máy từ xa, KVM Extender</title>
-<meta name="description" content="Giải pháp tối ưu máy tính cho gia đình, cá nhân và doanh nghiệp nhỏ. Bật tắt máy tính từ xa, lắp đặt thiết bị, chia máy tính bằng KVM Extender. Bảng giá công khai.">
+<title>Q_Hong IT - Bật máy tính từ xa, làm việc ở đâu cũng được</title>
+<meta name="description" content="Q_Hong IT - Bật máy tính từ xa, làm việc ở đâu cũng được. Tiết kiệm, tối ưu, riêng tư cho cá nhân, phòng trọ, gia đình, shop, team WFH và văn phòng nhỏ.">
 <style>
-body{font-family:Arial,sans-serif;margin:0;line-height:1.6;color:#222}
-header{background:#0b2a4a;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
-a{color:#0b6efd;text-decoration:none}
-.hero{padding:40px 20px;background:#eef4ff;text-align:center}
-.btn{display:inline-block;background:#0b6efd;color:#fff;padding:12px 20px;border-radius:8px;margin:6px}
-.btn2{background:#00a950}
-section{max-width:900px;margin:auto;padding:24px 20px}
-.card{border:1px solid #ddd;border-radius:10px;padding:16px;margin:10px 0}
-table{width:100%;border-collapse:collapse}
-th,td{border:1px solid #ddd;padding:10px;text-align:left}
-footer{background:#111;color:#fff;text-align:center;padding:20px}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;color:#111;line-height:1.7;background:#f6f8fb}
+a{text-decoration:none;color:inherit}
+.topbar{background:#0f0f0f;color:#fff;position:sticky;top:0;z-index:20}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:16px;padding:12px 18px}
+.logo{font-weight:900;font-size:22px} .logo span{color:#ffb800}
+.menu{display:flex;gap:6px;flex-wrap:wrap} .menu details{position:relative} .menu summary{cursor:pointer;padding:8px 10px;border-radius:8px;list-style:none} .menu summary:hover{background:#222}
+.menu details[open ] summary{background:#222}
+.drop{position:absolute;top:38px;left:0;background:#fff;color:#111;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:8px;min-width:210px}
+.drop a{display:block;padding:8px 10px;border-radius:8px} .drop a:hover{background:#fff3cd}
+.btn-quote{background:linear-gradient(90deg,#ffb800,#ff7a00);color:#111;font-weight:800;padding:10px 16px;border-radius:999px;border:0;cursor:pointer}
+.hero{background:#0f0f0f;color:#fff;padding:42px 18px}
+.hero-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.hero h1{font-size:42px;line-height:1.15;margin:0} .hero h1 em{color:#ffb800;font-style:normal}
+.slogan{color:#ffb800;font-weight:800;letter-spacing:.4px;margin:14px 0 6px}
+.hero p{color:#d6d6d6} .hero-btns{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(90deg,#ffb800,#ff7a00);color:#111;padding:13px 20px;border-radius:999px;font-weight:800}
+.btn-ghost{border:1px solid #555;color:#fff;padding:13px 20px;border-radius:999px}
+.hero-card{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:18px;padding:20px}
+.hero-card h3{margin:0 0 8px} .pill{display:inline-block;background:#222;border:1px solid #333;padding:6px 10px;border-radius:999px;font-size:13px;margin:4px 4px 0 0}
+.stat{display:flex;gap:12px;margin-top:16px} .stat div{background:#222;border-radius:12px;padding:12px;flex:1;text-align:center} .stat b{font-size:20px;color:#ffb800}
+.layout{max-width:1200px;margin:auto;display:grid;grid-template-columns:220px 1fr 280px;gap:20px;padding:22px 18px}
+.sidebar,.toc{position:sticky;top:70px;align-self:start}
+.card{background:#fff;border:1px solid #e8e8e8;border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,.04)}
+.sidebar a{display:block;padding:9px 10px;border-radius:10px;font-weight:600} .sidebar a:hover,.sidebar a.active{background:#fff3cd}
+.sidebar small{color:#666}
+.summary{background:#f1f3f5;border-left:4px solid #ffb800;border-radius:12px;padding:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px} .grid3 div{background:#fff;border:1px solid #e8e8e8;border-radius:14px;padding:16px}
+table{width:100%;border-collapse:collapse} th,td{padding:10px;border-bottom:1px solid #eee;text-align:left} th{background:#0f0f0f;color:#fff}
+.quote-card{background:#111;color:#fff;border-radius:16px;padding:18px} .quote-card a{display:block;text-align:center;padding:12px;border-radius:999px;margin-top:10px;font-weight:800} .zalo{background:#00b900;color:#fff} .fb{background:#1877f2;color:#fff}
+footer{background:#0f0f0f;color:#ddd;padding:22px;text-align:center;margin-top:20px}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.sidebar,.toc{position:static}.grid3{grid-template-columns:1fr}.menu{overflow-x:auto;flex-wrap:nowrap}}
 </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Q_Hong IT","description":"Tối ưu máy tính, bật máy từ xa, KVM Extender","areaServed":"Việt Nam","telephone":"+84-xxx-xxx-xxx","priceRange":"$$"}
-</script>
 </head>
 <body>
-<header><b>Q_Hong IT</b><a href="#lien-he" style="color:#fff">Liên hệ</a></header>
-<div class="hero">
-<h1>Tối ưu máy tính cho gia đình, cá nhân và doanh nghiệp nhỏ</h1>
-<p>Bật tắt máy tính từ xa. Lắp đặt thiết bị. Chia máy tính bằng KVM Extender. Bảng giá công khai.</p>
-<a class="btn" href="#bang-gia">Xem bảng giá</a>
-<a class="btn btn2" href="#lien-he">Nhắn Zalo</a>
+<div class="topbar"><div class="nav">
+<div class="logo">Q_Hong <span>IT</span></div>
+<div class="menu">
+<details><summary>About me ▾</summary><div class="drop"><a href="#gioi-thieu">Giới thiệu</a><a href="#lien-he">Liên hệ</a></div></details>
+<details><summary>Giải pháp ▾</summary><div class="drop"><a href="#ca-nhan">Cá nhân</a><a href="#phong-tro">Phòng trọ</a><a href="#gia-dinh">Gia đình</a><a href="#shop">Shop / Cửa hàng</a><a href="#team">Team Work / WFH / Mini Project</a><a href="#van-phong">Văn phòng nhỏ</a></div></details>
+<details><summary>Tải về ▾</summary><div class="drop"><a href="#tai-ve">Hướng dẫn cài đặt</a><a href="#tai-ve">Công cụ hỗ trợ</a></div></details>
+<details><summary>Tối ưu ▾</summary><div class="drop"><a href="#toi-uu">Tối ưu máy</a><a href="#toi-uu">Dọn dẹp và tăng tốc</a><a href="#toi-uu">Bảo mật cơ bản</a></div></details>
+<details><summary>Tìm hiểu ▾</summary><div class="drop"><a href="content/posts/bat-may-tinh-tu-xa.html">Bật máy từ xa</a><a href="content/posts/kvm-extender-la-gi.html">KVM Extender là gì</a><a href="#hoi-dap">Hỏi đáp</a></div></details>
+<a href="#bang-gia" style="padding:8px 10px">Bảng giá</a>
 </div>
-<section>
-<h2>Dịch vụ chính</h2>
-<div class="card"><b>1. Tối ưu máy tính gia đình và cá nhân</b><p>Máy chạy chậm, treo, khởi động lâu. Dọn dẹp, tối ưu, nâng cấp đúng chỗ cần nâng.</p></div>
-<div class="card"><b>2. Tối ưu máy tính cho doanh nghiệp nhỏ</b><p>Tối ưu 5 đến 10 máy, chuẩn hóa cài đặt, bảo trì định kỳ.</p></div>
-<div class="card"><b>3. Bật tắt máy tính từ xa</b><p>Cấu hình Wake on LAN, bật máy từ xa an toàn, làm việc từ nhà như ngồi ở văn phòng.</p></div>
-<div class="card"><b>4. Chia máy tính bằng KVM Extender</b><p>Dùng 1 máy tính ở 2 vị trí khác nhau, tiết kiệm chi phí mua máy mới.</p></div>
-</section>
-<section id="bang-gia">
-<h2>Bảng giá công khai</h2>
-<p>Giá dưới đây lấy từ file <b>content/pricing.json</b>. Bạn chỉ cần sửa file đó, giá ở đây tự đổi.</p>
+<button class="btn-quote" onclick="document.getElementById('nhan-bao-gia').scrollIntoView({behavior:'smooth'})">Nhận báo giá</button>
+</div></div>
+
+<section class="hero"><div class="hero-inner">
+<div>
+<div class="slogan">SAVE MORE. OPTIMIZE BETTER. STAY PRIVATE.</div>
+<h1>Bật máy tính từ xa,<br><em>làm việc ở đâu cũng được.</em></h1>
+<p>Không cần chạy tới máy. Chỉ cần bấm 1 nút, máy ở nhà, ở phòng trọ, ở văn phòng tự bật lên để bạn làm việc từ xa. Tắt máy cũng từ xa, an toàn và tiết kiệm điện.</p>
+<div class="hero-btns"><a class="btn-primary" href="#nhan-bao-gia">Nhận báo giá - Zalo / Facebook</a><a class="btn-ghost" href="#giai-phap">Xem giải pháp ↓</a></div>
+<p style="font-size:13px">Hỗ trợ cài đặt giải pháp bật máy từ xa và giải pháp đa người dùng tương tự ASTER. Không bán lại sản phẩm ASTER. Giá bạn sẽ cập nhật sau.</p>
+</div>
+<div class="hero-card"><h3>🖥️ Máy của bạn - Điều khiển từ xa</h3><p style="color:#ccc">Máy ở nhà đang tắt. Bạn ở quán cà phê. Bạn bấm nút trên điện thoại, máy tự bật.</p><div><span class="pill">⏻ Bật máy</span><span class="pill">⏻ Tắt máy</span><span class="pill">🔒 Riêng tư</span></div><div class="stat"><div><b>10 giây</b><br><small>Bật máy</small></div><div><b>100%</b><br><small>Riêng tư</small></div><div><b>0đ</b><br><small>Mua máy mới</small></div></div><p style="font-size:13px;color:#aaa">Demo giao diện. Máy thật sẽ được cấu hình Wake on LAN + bảo mật theo từng nhà.</p></div>
+</div></section>
+
+<div class="layout">
+<aside class="sidebar card" id="giai-phap"><b>Giải pháp</b><br><small>Chọn nhóm của bạn</small><br><br>
+<a href="#ca-nhan" class="active">👤 Cá nhân<small><br>1 người, 1 máy, làm ở nhiều nơi</small></a>
+<a href="#phong-tro">🏠 Phòng trọ<small><br>Không gian nhỏ, cần gọn và tiết kiệm</small></a>
+<a href="#gia-dinh">👨‍👩‍👧 Gia đình<small><br>1 máy cho cả nhà, mỗi người 1 tài khoản</small></a>
+<a href="#shop">🏪 Shop / Cửa hàng<small><br>Bán hàng, kho, camera, in bill</small></a>
+<a href="#team">👥 Team Work / WFH / Mini Project<small><br>Team 2-6 người làm chung 1 máy mạnh</small></a>
+<a href="#van-phong">🏢 Văn phòng nhỏ<small><br>2-12 người, mỗi người 1 màn hình</small></a>
+</aside>
+
+<main>
+<div class="summary"><b>Tóm tắt</b><br>Bật máy tính từ xa giúp bạn làm việc ở đâu cũng được, không cần mua máy mới, không cần chạy tới máy. Chỉ cần cấu hình Wake on LAN + bảo mật đúng, bạn bấm 1 nút là máy bật, làm xong bấm tắt từ xa. Phù hợp cho cá nhân, phòng trọ, gia đình, shop, team WFH và văn phòng nhỏ.</div>
+
+<h2 id="ca-nhan">1. Vấn đề bạn đang gặp</h2>
+<p>Bạn đang ở ngoài mà file quan trọng nằm trong máy ở nhà đang tắt. Bạn phải chạy về nhà bật máy, hoặc nhờ người nhà bật giúp. Mất thời gian, mất việc.</p>
+<p>Nhiều người để máy chạy 24/24 để khỏi mất công bật, nhưng tốn điện, máy nóng, nhanh hỏng, và không an toàn.</p>
+
+<h2>2. Cách bật máy từ xa hoạt động</h2>
+<p>Nguyên lý đơn giản: Máy tính khi tắt vẫn còn 1 ít điện nuôi card mạng. Khi bạn gửi 1 gói tin đặc biệt gọi là Wake on LAN tới đúng địa chỉ của máy đó, máy sẽ tự bật lên như bạn bấm nút nguồn.</p>
+<ul><li><b>Bước 1:</b> Bật Wake on LAN trong BIOS và trong Windows.</li><li><b>Bước 2:</b> Cấu hình router và bảo mật để chỉ bạn mới bật được máy.</li><li><b>Bước 3:</b> Bạn dùng điện thoại hoặc máy khác bấm Bật / Tắt từ xa.</li></ul>
+<p>Bạn không cần tự mò. Q_Hong IT sẽ cấu hình tận nơi hoặc từ xa, test cho bạn bấm được mới bàn giao.</p>
+
+<h2>3. Lợi ích - Tiết kiệm, Tối ưu, Riêng tư</h2>
+<div class="grid3"><div><b>💰 Tiết kiệm</b><br>Không cần mua máy mới. Không cần để máy chạy cả ngày. Tiết kiệm điện và tiền mua máy.</div><div><b>⚡ Tối ưu</b><br>Máy chỉ chạy khi bạn cần. Máy mát hơn, bền hơn, chạy nhanh hơn vì đã được tối ưu.</div><div><b>🔒 Riêng tư</b><br>Chỉ bạn mới bật được máy của bạn. Có mật khẩu, có bảo mật. Không ai xem được dữ liệu của bạn.</div></div>
+
+<h2 id="phong-tro">4. Giải pháp cho từng nhóm</h2>
+<h3 id="gia-dinh">Gia đình - 1 máy cho cả nhà</h3><p>Ba mẹ làm việc, con học online, mỗi người 1 tài khoản riêng, không lẫn dữ liệu. Tối ưu 1 máy mạnh là đủ, không cần mua 2-3 máy.</p>
+<h3 id="shop">Shop / Cửa hàng</h3><p>Máy ở shop tắt sau giờ bán, bạn ở nhà vẫn bật lên để xem kho, xem camera, in báo cáo. Sáng ra máy tự bật trước giờ mở cửa.</p>
+<h3 id="team">Team Work / WFH / Mini Project</h3><p>Team 2-6 người dùng chung 1 máy mạnh để render, code, thiết kế. Mỗi người 1 màn hình, 1 bàn phím, làm việc độc lập mà không cần mua mỗi người 1 máy mạnh.</p>
+<h3 id="van-phong">Văn phòng nhỏ</h3><p>Văn phòng 2-12 người, mỗi người 1 chỗ ngồi, dùng chung 1 máy chủ mạnh. Tối ưu chi phí, dễ bảo trì, dễ bảo mật.</p>
+
+<h2 id="bang-gia">5. Bảng giá công khai</h2>
+<p>Giá dưới đây lấy từ file <b>content/pricing.json</b>. Bạn chỉ cần sửa file đó, giá ở đây tự đổi. Bạn sẽ cập nhật giá thật sau.</p>
 <div id="pricing">Đang tải bảng giá...</div>
-</section>
-<section>
-<h2>Bài viết giải pháp</h2>
-<ul>
-<li><a href="content/posts/bat-may-tinh-tu-xa.html">Cách bật tắt máy tính từ xa cho văn phòng nhỏ</a></li>
-<li><a href="content/posts/kvm-extender-la-gi.html">KVM Extender là gì, khi nào nên dùng</a></li>
-</ul>
-</section>
-<section>
-<h2>Hỏi đáp nhanh</h2>
-<p><b>Hỏi: KVM Extender có cần mua thêm máy tính không?</b><br>Đáp: Không. KVM Extender giúp bạn dùng 1 máy tính ở 2 vị trí khác nhau.</p>
-<p><b>Hỏi: Bật máy từ xa có an toàn không?</b><br>Đáp: An toàn nếu cấu hình đúng, dùng mật khẩu mạnh và chỉ mở cổng cần thiết.</p>
-</section>
-<section id="lien-he">
-<h2>Liên hệ</h2>
-<p>Zalo / Điện thoại: 0902492176</p>
-<p>Email: nqhhuecit@gmail.com</p>
-<p>Khu vực phục vụ: TP.HCM và hỗ trợ từ xa toàn quốc</p>
-</section>
-<footer>© Q_Hong IT | File llms.txt và sitemap giúp AI đọc hiểu web này</footer>
+
+<h2 id="hoi-dap">6. Hỏi đáp</h2>
+<p><b>Máy tắt hoàn toàn có bật được không?</b> - Được, nếu máy vẫn cắm điện và đã bật Wake on LAN. Máy rút điện thì không bật được.</p>
+<p><b>Có an toàn không, người khác có bật được máy tôi không?</b> - Không, nếu cấu hình đúng. Chỉ thiết bị của bạn mới gửi được lệnh, có mật khẩu và bảo mật router.</p>
+<p><b>Có cần để máy chạy cả ngày không?</b> - Không. Máy tắt hẳn, khi cần mới bật, nên tiết kiệm điện.</p>
+
+<h2 id="gioi-thieu">Về Q_Hong IT</h2>
+<p>Q_Hong IT hỗ trợ tối ưu máy tính cho gia đình, cá nhân, shop và văn phòng nhỏ tại TP.HCM và hỗ trợ từ xa toàn quốc. Làm xong mới tính tiền, có hướng dẫn sử dụng sau khi bàn giao.</p>
+</main>
+
+<aside class="toc">
+<div class="card"><b>Trong bài này</b><br><a href="#ca-nhan">1. Vấn đề</a><br><a href="#giai-phap">2. Cách hoạt động</a><br><a href="#bang-gia">3. Bảng giá</a><br><a href="#hoi-dap">4. Hỏi đáp</a></div>
+<div class="card" id="nhan-bao-gia"><b>Nhận báo giá</b><p style="font-size:14px;color:#555">Nhắn cho mình nhóm của bạn: Cá nhân / Phòng trọ / Gia đình / Shop / Team / Văn phòng nhỏ, mình báo giá trong 10 phút.</p><a class="zalo" style="display:block;text-align:center;padding:12px;border-radius:999px;margin-top:10px;font-weight:800;background:#00b900;color:#fff" href="#">Nhắn Zalo</a><a class="fb" style="display:block;text-align:center;padding:12px;border-radius:999px;margin-top:10px;font-weight:800;background:#1877f2;color:#fff" href="#">Nhắn Facebook</a><p style="font-size:12px;color:#888">Bạn thay link Zalo và Facebook thật của bạn vào 2 nút này.</p></div>
+<div class="card" id="lien-he"><b>Liên hệ</b><p>Email: nqhhuecit@gmail.com<br>TP.HCM - Hỗ trợ từ xa toàn quốc</p><p><a href="content/posts/bat-may-tinh-tu-xa.html">Bài viết: Bật máy từ xa →</a><br><a href="content/posts/kvm-extender-la-gi.html">Bài viết: KVM Extender là gì →</a></p></div>
+</aside>
+</div>
+
+<footer>© Q_Hong IT - Save More. Optimize Better. Stay Private.</footer>
 <script>
-fetch('content/pricing.json').then(r=>r.json()).then(data=>{
-let html='<table><tr><th>Dịch vụ</th><th>Giá</th><th>Ghi chú</th></tr>';
-data.services.forEach(s=>{html+=`<tr><td>${s.name}</td><td>${s.price}</td><td>${s.note}</td></tr>`});
-html+='</table>';
-document.getElementById('pricing').innerHTML=html;
-});
+fetch('content/pricing.json').then(r=>r.json()).then(d=>{
+let h='<table><tr><th>Dịch vụ</th><th>Mô tả</th><th>Giá</th></tr>';
+d.forEach(x=>{h+='<tr><td>'+x.name+'</td><td>'+(x.desc||'')+'</td><td>'+x.price+'</td></tr>'});
+h+='</table>'; document.getElementById('pricing').innerHTML=h;
+}).catch(()=>{document.getElementById('pricing').innerHTML='<p>Bảng giá sẽ được cập nhật. Bạn nhắn Zalo để nhận báo giá mới nhất.</p>'});
 </script>
 </body>
 </html>
