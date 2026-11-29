@@ -1,40 +1,54 @@
-1. Tại sao bỏ qua việc bật tắt máy tính từ xa?
-1.1 Tiết kiệm thời gian và công sức
-Không cần di chuyển tới máy: Khi làm việc ở nơi khác (ví dụ: văn phòng, nhà, phòng khách), bạn có thể bật máy tính ngay khi cần mà không cần phải đi tới máy.
-Tự động hóa quy trình: Bạn có thể lập lịch tự động khởi động hoặc tắt máy vào thời gian nhất định, phù hợp với lịch làm việc hay thời gian nghỉ ngơi.
-1.2 Nâng cao hiệu suất và độ bền của máy tính
-Tắt máy khi không sử dụng: Máy tính luôn chạy liên tục gây tiêu thụ điện năng và nhiệt độ cao, có thể rút ngắn tuổi thọ linh kiện.
-Bật máy khi cần: Khi máy đang ngủ (standby) hoặc trong chế độ ngủ (sleep), bạn có thể bật nó lên ngay lập tức khi nhận yêu cầu.
-1.3 Tối ưu tài nguyên và bảo mật
-Giảm thiểu rủi ro mất dữ liệu: Khi tắt máy đúng cách, hệ điều hành sẽ đóng tất cả các tiến trình, giảm nguy cơ dữ liệu bị hỏng.
-Kiểm soát truy cập: Bạn có thể giới hạn quyền điều khiển cho người dùng cụ thể, tăng tính bảo mật.
-Có thể bạn quan tâm: Zalo Trực Tuyến Trên Máy Tính: Cách Sử Dụng, Lợi Ích Và Các Bước Thực Hiện
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cách bật tắt máy tính từ xa cho văn phòng nhỏ | Q_Hong IT</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;line-height:1.7;color:#222}
+header{background:#0b2a4a;color:#fff;padding:14px 18px}
+header a{color:#fff;text-decoration:none}
+main{max-width:800px;margin:auto;padding:20px}
+h1{font-size:26px;line-height:1.3}
+h2{margin-top:28px;color:#0b2a4a}
+h3{margin-top:20px}
+p{margin:10px 0}
+.btn{display:inline-block;background:#0b6efd;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;margin-top:16px}
+footer{background:#111;color:#fff;text-align:center;padding:16px;margin-top:30px}
+</style>
+</head>
+<body>
+<header><a href="../../index.html">← Quay lại trang chủ Q_Hong IT</a></header>
+<main>
+<h1>Cách bật tắt máy tính từ xa cho văn phòng nhỏ</h1>
+<p>Cách bật máy tính từ xa là dùng tính năng Wake on LAN. Bạn không cần chạy tới máy, chỉ cần gửi lệnh bật máy qua mạng là máy tự bật lên để bạn làm việc từ xa.</p>
 
-2. Các công cụ và công nghệ hỗ trợ
-2.1 Windows Remote Desktop (RDP)
-Cấu hình: Bật “Remote Desktop” trong cài đặt “System” và cấp quyền cho người dùng.
-Ưu điểm: Dễ dàng tích hợp với Windows Server, hỗ trợ chuyển đổi tắt máy bằng lệnh “shutdown”.
-Nhược điểm: Chỉ hỗ trợ hệ điều hành Windows, cần kết nối mạng nội bộ hoặc VPN.
-2.2 Wake-on-LAN (WOL)
-Khái niệm: Giải pháp để “gọi” máy tính từ mạng khi nó đang tắt (đang ở chế độ off nhưng bật nguồn).
-Cách thức: Gửi một packet “magic” tới địa chỉ MAC của máy tính, thường được phát hiện qua router.
-Ứng dụng: Đặt máy tính vào chế độ ảo tắt (standby) và bật lại khi cần.
-2.3 PowerShell Remote
-Cấu hình: Sử dụng “Enable-PSRemoting” để bật remote PowerShell.
-Lệnh điều khiển: Stop-Computer và Start-Computer (khi WOL được kích hoạt).
-Ưu điểm: Tích hợp sâu với Windows, hỗ trợ script tự động.
-2.4 SSH trên Windows (OpenSSH)
-Cài đặt: Windows 10/11 có sẵn tính năng OpenSSH Server.
-Lệnh: shutdown /s /t 0 để tắt máy, shutdown /r /t 0 để khởi động lại.
-Ưu điểm: Hỗ trợ cross-platform, dễ dàng tích hợp vào script.
-2.5 Ứng dụng bên thứ ba
-TeamViewer: Cung cấp tính năng bật merasa máy tính từ xa, hỗ trợ đa nền tảng.
-AnyDesk: Khả năng tương tự TeamViewer, tốc độ cao, bảo mật SSL/TLS.
-LogMeIn: Hỗ trợ tính năng “Wake-on-LAN” và “Remote Desktop”.
-3. Cách triển khai điều khiển bật tắt máy tính từ xa
+<h2>1. Tại sao nên dùng bật tắt máy từ xa?</h2>
+<h3>1.1 Tiết kiệm thời gian và công sức</h3>
+<p>Khi làm việc ở nơi khác, ví dụ ở nhà hay phòng khách, bạn có thể bật máy tính ngay khi cần mà không cần đi tới máy. Bạn có thể lập lịch tự động bật và tắt máy vào thời gian nhất định.</p>
+<h3>1.2 Nâng cao hiệu suất và độ bền máy</h3>
+<p>Máy tính không cần chạy suốt ngày, giảm tiêu thụ điện và nhiệt độ cao, giúp tăng tuổi thọ linh kiện. Khi máy đang ngủ, bạn vẫn bật nó lên ngay khi nhận yêu cầu.</p>
+<h3>1.3 Tối ưu tài nguyên và bảo mật</h3>
+<p>Khi tắt máy đúng cách, hệ điều hành sẽ đóng các tiến trình, giảm nguy cơ bị hỏng dữ liệu. Bạn có thể kiểm soát truy cập bằng mật khẩu và chỉ mở cổng cần thiết.</p>
 
-3.1 Bật Wake-on-LAN trên BIOS/UEFI
-Vào BIOS/UEFI: Khởi động lại máy tính, nhấn phím DEL hoặc F2 (tùy tùy).
-Tìm mục “Power Management”: Chọn “Wake on LAN” hoặc “Power on by PCI-E”.
-Bật tính năng: Đặt thành Enabled.
-Lưu và thoát: Nhấn F10 và khởi động lại.
+<h2>2. Các công cụ và công nghệ hỗ trợ</h2>
+<h3>2.1 【entity-Windows¦canonical_name=Windows】 Remote Desktop (RDP)</h3>
+<p>Bật Remote Desktop trong cài đặt System và cấp quyền cho người dùng. Ưu điểm là tích hợp sẵn với 【entity-Windows¦canonical_name=Windows】, dễ dùng. Nhược điểm là cần kết nối mạng nội bộ hoặc VPN.</p>
+<h3>2.2 Wake on LAN (WOL)</h3>
+<p>Đây là giải pháp để gọi máy đang tắt bật lên. Máy sẽ nhận một gói tin magic gửi tới địa chỉ MAC của máy, thường qua router. Bạn cần để máy ở chế độ tắt nhưng vẫn cấp nguồn.</p>
+<h3>2.3 PowerShell Remote</h3>
+<p>Dùng lệnh Enable-PSRemoting để bật remote PowerShell. Sau đó bạn dùng lệnh Stop-Computer để tắt máy, Start-Computer khi WOL đã bật. Phù hợp với người dùng 【entity-Windows¦canonical_name=Windows】, viết script tự động dễ.</p>
+<h3>2.4 SSH trên 【entity-Windows¦canonical_name=Windows】</h3>
+<p>Cài đặt OpenSSH Server có sẵn trên 【entity-Windows¦canonical_name=Windows】 10 và 11. Lệnh shutdown /s /t 0 để tắt máy, shutdown /r /t 0 để khởi động lại. Hỗ trợ đa nền tảng, dễ tích hợp vào script.</p>
+<h3>2.5 Ứng dụng bên thứ ba</h3>
+<p>TeamViewer, AnyDesk, LogMeIn đều có tính năng Wake on LAN và điều khiển từ xa, tốc độ cao, bảo mật SSL. Phù hợp nếu bạn không muốn cấu hình router phức tạp.</p>
+
+<h2>3. Cách khai triển thực tế</h2>
+<h3>3.1 Bật Wake on LAN trên BIOS/UEFI</h3>
+<p>Vào BIOS/UEFI bằng phím DEL hoặc F2 khi khởi động. Tìm mục Power Management, chọn Wake on LAN hoặc Power on by PCI-E, đặt thành Enabled. Lưu và thoát bằng phím F10.</p>
+<p>Bạn cần hỗ trợ cấu hình chi tiết cho văn phòng của bạn, cứ nhắn cho mình để mình khảo sát và làm tận nơi, không cần tự mò.</p>
+<a class="btn" href="../../index.html#lien-he">Nhắn Zalo để được hỗ trợ</a>
+</main>
+<footer>© Q_Hong IT</footer>
+</body>
+</html>
