@@ -32,13 +32,13 @@ footer{background:#111;color:#fff;text-align:center;padding:16px;margin-top:30px
 <p>Khi tắt máy đúng cách, hệ điều hành sẽ đóng các tiến trình, giảm nguy cơ bị hỏng dữ liệu. Bạn có thể kiểm soát truy cập bằng mật khẩu và chỉ mở cổng cần thiết.</p>
 
 <h2>2. Các công cụ và công nghệ hỗ trợ</h2>
-<h3>2.1 【entity-Windows¦canonical_name=Windows】 Remote Desktop (RDP)</h3>
-<p>Bật Remote Desktop trong cài đặt System và cấp quyền cho người dùng. Ưu điểm là tích hợp sẵn với 【entity-Windows¦canonical_name=Windows】, dễ dùng. Nhược điểm là cần kết nối mạng nội bộ hoặc VPN.</p>
+<h3>2.1 Remote Desktop (RDP)</h3>
+<p>Bật Remote Desktop trong cài đặt System và cấp quyền cho người dùng. Ưu điểm là tích hợp sẵn với Windows, dễ dùng. Nhược điểm là cần kết nối mạng nội bộ hoặc VPN.</p>
 <h3>2.2 Wake on LAN (WOL)</h3>
 <p>Đây là giải pháp để gọi máy đang tắt bật lên. Máy sẽ nhận một gói tin magic gửi tới địa chỉ MAC của máy, thường qua router. Bạn cần để máy ở chế độ tắt nhưng vẫn cấp nguồn.</p>
 <h3>2.3 PowerShell Remote</h3>
-<p>Dùng lệnh Enable-PSRemoting để bật remote PowerShell. Sau đó bạn dùng lệnh Stop-Computer để tắt máy, Start-Computer khi WOL đã bật. Phù hợp với người dùng 【entity-Windows¦canonical_name=Windows】, viết script tự động dễ.</p>
-<h3>2.4 SSH trên 【entity-Windows¦canonical_name=Windows】</h3>
+<p>Dùng lệnh Enable-PSRemoting để bật remote PowerShell. Sau đó bạn dùng lệnh Stop-Computer để tắt máy, Start-Computer khi WOL đã bật. Phù hợp với người dùng Windows, viết script tự động dễ.</p>
+<h3>2.4 SSH trên Windows</h3>
 <p>Cài đặt OpenSSH Server có sẵn trên 【entity-Windows¦canonical_name=Windows】 10 và 11. Lệnh shutdown /s /t 0 để tắt máy, shutdown /r /t 0 để khởi động lại. Hỗ trợ đa nền tảng, dễ tích hợp vào script.</p>
 <h3>2.5 Ứng dụng bên thứ ba</h3>
 <p>TeamViewer, AnyDesk, LogMeIn đều có tính năng Wake on LAN và điều khiển từ xa, tốc độ cao, bảo mật SSL. Phù hợp nếu bạn không muốn cấu hình router phức tạp.</p>
